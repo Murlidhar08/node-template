@@ -2,7 +2,7 @@
 # TEMPLATE SYNC WITH REPO
 # ------------------------
 # Add upstream repo
-`git remote add upstream https://github.com/Murlidhar08/next-auth-template.git`
+`git remote add upstream https://github.com/Murlidhar08/node-template.git`
 
 # Disable remote branch push
 `git remote set-url --push upstream DISABLE`

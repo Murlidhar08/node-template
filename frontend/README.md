@@ -61,7 +61,6 @@ frontend/
 │   │   │   ├── user.ts
 │   │   │   └── index.ts
 │   │   ├── use-admin-dashboard.ts # Admin dashboard filtering & actions hook
-│   │   ├── use-app-config-registry.ts
 │   │   ├── use-storage-item.ts    # File/folder rename, expand, delete hook
 │   │   ├── use-system-update.ts   # Update source switching & webhook trigger hook
 │   │   └── use-user-management.ts # User search, filters & stats hook

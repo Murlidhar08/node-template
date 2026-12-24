@@ -1,7 +1,7 @@
 /**
  * Repository level configs
  */
-export const DEFAULT_REPO = "Murlidhar08/next-auth-template";
+export const DEFAULT_REPO = "Murlidhar08/node-template";
 export const BRANCH = "main";
 
 export const APP = {
